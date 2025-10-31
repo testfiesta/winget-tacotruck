@@ -1,0 +1,14 @@
+# Created using wingetcreate 1.5.7.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.5.0.schema.json
+
+PackageIdentifier: TestFiesta.TacoTruck
+PackageVersion: 1.0.0-beta.30
+InstallerType: portable
+Commands:
+  - tacotruck
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/testfiesta/tacotruck/releases/download/v1.0.0-beta.30/tacotruck-1.0.0-beta.30-windows-x64.exe
+    InstallerSha256: 22b97a711b008995bfde36ddcf85981ba4164104d9c8f3a6b6d43facda0a7fa3
+ManifestType: installer
+ManifestVersion: 1.5.0
